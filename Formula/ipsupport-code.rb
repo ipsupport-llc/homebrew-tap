@@ -10,23 +10,23 @@ class IpsupportCode < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.75.0/ipsupport-code_v0.75.0_darwin-arm64.tar.gz"
-      sha256 "896b08a58dac5b9e59d2c0fd6823d43f1bf1286c1db323804002c630d1f8cb3b"
+      url "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.76.0/ipsupport-code_v0.76.0_darwin-arm64.tar.gz"
+      sha256 "bf133a5cad91adaf6aeced9ad380840b6742b1bb136fba04fe8c198a9337d34a"
     end
     on_intel do
-      url "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.75.0/ipsupport-code_v0.75.0_darwin-amd64.tar.gz"
-      sha256 "e0a15ff8785dd47f9fa25eb5333220655096241181f79ecccb266363717d465c"
+      url "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.76.0/ipsupport-code_v0.76.0_darwin-amd64.tar.gz"
+      sha256 "e3dc08388647e35dca8e1feb39b3b88176af9876e0c6657776abc983c8b56f04"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.75.0/ipsupport-code_v0.75.0_linux-arm64.tar.gz"
-      sha256 "7a12d9c2d513756e2f3a5f773b29a16d33353fb30b9c7e2372eebb73a086ec4d"
+      url "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.76.0/ipsupport-code_v0.76.0_linux-arm64.tar.gz"
+      sha256 "7968a7a8f8709a0f39be43b14c6380a9bfba510839e62bd33378e945828fff03"
     end
     on_intel do
-      url "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.75.0/ipsupport-code_v0.75.0_linux-amd64.tar.gz"
-      sha256 "d18e813474946448d492cc2dc1c2fbc394fa01989d72b689628a93928f95651f"
+      url "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.76.0/ipsupport-code_v0.76.0_linux-amd64.tar.gz"
+      sha256 "23908f98126ece86b4daba6337aec62ea90c22c3cacddbc5b65d46f182ee1dfb"
     end
   end
 
