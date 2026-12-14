@@ -15,7 +15,8 @@ Casks/llmtray.rb      ipsupport-llc/llmtray LLMTray.dmg
 Casks/llmtray-full.rb ipsupport-llc/llmtray LLMTray-Full.dmg
 "
 
-fail() {
+fail()
+{
   echo "::error::$*" >&2
   exit 1
 }
