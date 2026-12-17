@@ -1,6 +1,6 @@
 cask "llmtray-full" do
-  version "0.9.5"
-  sha256 "f013b7f1ecb26800f4583f5d7ee3a66e25d36bd58b3176955c44c18d49e86c68"
+  version "0.9.6"
+  sha256 "f142d53fa5193e0df594f397fa3eb142a275fde2a9366c51dee6ae6b7cd932c4"
 
   url "https://github.com/ipsupport-llc/llmtray/releases/download/v#{version}/LLMTray-Full.dmg"
   name "LLMTray Full"
